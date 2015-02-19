@@ -10,6 +10,4 @@ The quickest way to learn how to use this tool is to read the [Quick Start Guide
 Please give feedback, raise tickets and I'd love some screenshots and thread-dumps that are interesting!
 
 Thanks,
-
-[[project_admins]]
-[[download_button]]
+Robert
